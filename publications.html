@@ -4,15 +4,31 @@
     <meta charset="UTF-8">
     <title>Publications - あなたの名前</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        header p {
+            line-height: 0.5;
+        }
+    </style>
 </head>
 <body>
     <header>
-        <h1>Publications & Presentations</h1>
+        <div class="header-top">
+            <h1>Publications</h1>
+            <div class="header-contact">
+            <ul>
+                <p>Email: karyu (at) elsi.jp</p>
+                <p><a href="https://orcid.org/0000-0001-5148-6248" target="_blank">ORCID</a></p>
+                <p><a href="https://scholar.google.com/citations?user=WR2N4aQAAAAJ&hl=en" target="_blank">Google Scholar</a></p>
+                <p><a href="https://researchmap.jp/karyu" target="_blank">Researchmap</a></p>
+            </ul>
+            </div>
+        </div>
         <nav>
             <a href="index.html">Home</a>
             <a href="research.html">Research</a>
-            <a href="publications.html">Publications</a>
             <a href="cv.html">CV</a>
+            <a href="publications.html">Publications</a>
+            <a href="presentations.html">Presentations</a>
             <!-- Language toggles: both languages point to the same publications page -->
             <a href="index_ja.html">日本語</a>
 <!--            <a href="index.html">English</a> -->
@@ -20,7 +36,7 @@
     </header>
 
     <main>
-        <h2>査読付き学術論文 (Peer-Reviewed Papers)</h2>
+        <h2>First Author Papers</h2>
         <ol>
             <li class="pub-item">
                 <strong>Your Name</strong>, Co-author A, Co-author B (2025). 
@@ -30,14 +46,15 @@
             </li>
         </ol>
 
-        <h2>国際学会発表 (International Conferences)</h2>
-        <ul>
-            <li>
-                <strong>Your Name</strong>, Co-author (2025). 
-                "Title of presentation," 
-                <em>Lunar and Planetary Science Conference (LPSC)</em>, Poster, Texas, USA.
+        <h2>Co-Author Papers</h2>
+        <ol>
+            <li class="pub-item">
+                <strong>Your Name</strong>, Co-author A, Co-author B (2025). 
+                "Title paper." 
+                <em>Journal of Geophysical Research: Planets</em>, 130(2), e2024JE00xxxx. 
+                <a href="https://doi.org/xxxx" target="_blank">[DOI]</a>
             </li>
-        </ul>
+        </ol>
     </main>
 </body>
 </html>
