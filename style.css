@@ -49,6 +49,10 @@ nav a:hover {
 h1, h2, h3 {
     color: #1a2a6c;
 }
+/* Small utility class to add extra top spacing for specific sections */
+.section-gap {
+    margin-top: 2.2em;
+}
 /* About row: text + vertical profile photo */
 .about-row {
     display: flex;
@@ -92,4 +96,51 @@ footer {
     font-size: 0.8em;
     text-align: center;
     color: #777;
+}
+/* CV-style rows: period on the left, description on the right */
+.cv-list {
+    display: grid;
+    grid-template-columns: 9.5em 1fr;
+    gap: 10px 16px;
+    margin: 0 0 1em;
+}
+.cv-list dt {
+    color: #555;
+    white-space: nowrap;
+}
+.cv-list dd {
+    margin: 0;
+}
+.cv-list dd ul {
+    margin: 4px 0 0;
+    padding-left: 1.2em;
+}
+@media (max-width: 700px) {
+    .cv-list {
+        grid-template-columns: 1fr;
+        gap: 2px;
+    }
+    .cv-list dd {
+        margin-bottom: 10px;
+    }
+}
+/* Figures on the research page */
+figure {
+    margin: 1.5em 0;
+    text-align: center;
+}
+figure img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+figcaption {
+    font-size: 0.9em;
+    color: #555;
+    margin-top: 6px;
+    text-align: left;
+}
+.research-item:last-child {
+    border-bottom: none;
 }

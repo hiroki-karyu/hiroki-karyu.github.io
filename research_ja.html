@@ -2,6 +2,7 @@
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>研究 - 狩生宏喜</title>
     <link rel="stylesheet" href="style.css">
     <style>
@@ -27,22 +28,86 @@
             <a href="index_ja.html">ホーム</a>
             <a href="research_ja.html">研究</a>
             <a href="cv_ja.html">経歴</a>
-            <a href="publications.html">出版物</a>
-            <a href="presentations.html">発表</a>
+            <a href="publications_ja.html">出版物</a>
+            <a href="presentations_ja.html">発表</a>
+            <a href="teachingservice_ja.html">教育・コミュニティ活動</a>
             <a href="research.html">English</a>
         </nav>
     </header>
 
     <main>
         <div class="research-item">
-            <h2>1. 研究テーマA</h2>
-            <p>あああ</p>
+            <h2>概要</h2>
+            <p>
+                金星の気候は雲によって決まっています。硫酸（H<sub>2</sub>SO<sub>4</sub>）の雲は入射する太陽光の70%以上を反射しており、
+                雲がなければ地表はさらに約200 K高温になります。観測によると、雲の柱量は10倍、アルベドや粒径は2倍程度、空間的・時間的に変動しています。
+                雲は放射を通じて対流や大循環を駆動し、逆にこれらの力学過程が雲を形づくります。
+            </p>
+            <p>
+                この相互作用を理解するには、惑星規模の力学と個々の粒子の物理の両方が必要です。
+                私は大気大循環モデル（GCM）から研究を始め、雲の形成過程を理解するために微物理へと進みました。
+            </p>
         </div>
 
         <div class="research-item">
-            <h2>2. 研究テーマB</h2>
-            <p>あああ</p>
+            <h2>1. 循環は雲をどう形づくるか：GCMによる研究</h2>
+            <p>
+                近赤外観測では、金星低緯度に惑星規模の雲の模様が準周期的に伝播する様子が見られますが、その形成メカニズムは分かっていませんでした。
+                そこで、凝結・蒸発・重力沈降と簡易的な化学によるH<sub>2</sub>SO<sub>4</sub>の循環を表現する金星GCMの解析を行いました
+                （<a href="https://doi.org/10.1029/2022JE007595" target="_blank">Karyu et al., 2023, <em>JGR Planets</em></a>）。
+            </p>
+            <p>
+                金星のように自転の遅い惑星では、コリオリ力が弱いために波動や循環が惑星規模まで成長し、
+                大規模な残差循環によって物質が赤道から極へ輸送されます。
+                モデルで再現された雲の光学的厚さは、観測と整合する準周期的な変動を示し、赤道ケルビン波と相関していました。
+                分散関係に基づいて波の振幅を解析することで、ケルビン波の鉛直風がこの雲模様の維持に不可欠であることを定量的に示しました。
+                言い換えれば、雲を通過する波の鉛直運動が雲によってどのように可視化されるかを示したことになります。
+            </p>
+        </div>
+
+        <div class="research-item">
+            <h2>2. 金星の雲はどのようにできるのか：ナノメートルからの微物理</h2>
+            <p>
+                金星の雲粒は、約1 nmの分子クラスターから始まり、マイクロメートルサイズの液滴へと成長します。
+                この成長を追跡するために、<strong>SPECK</strong>（Simulator of Particle Evolution, Composition, and Kinetics;
+                <a href="https://doi.org/10.1029/2025EA004203" target="_blank">Karyu et al., 2025, <em>Earth and Space Science</em></a>）を開発しました。
+                SPECKは、凝結時の数値拡散を最小限に抑える moving-center ビン法を惑星の雲微物理モデルとして初めて採用したモデルです。
+                任意の数の成分の同時凝結を扱うことができ、Pioneer Venus プローブが測定した雲構造を再現し、
+                通常の半分の解像度でも精度を保ちながら6倍高速に計算できます。
+                当初から3次元モデルへの組み込みと他惑星への応用を念頭に設計しています
+                （<a href="https://doi.org/10.5281/zenodo.14600375" target="_blank">ソースコード</a>）。
+            </p>
+            <h3>下層ヘイズの宇宙起源</h3>
+            <p>
+                約50年にわたり、突入プローブは雲底より下に不揮発性粒子の層を検出してきました。そこではH<sub>2</sub>SO<sub>4</sub>は液体として安定に存在できませんが、
+                この「下層ヘイズ」の組成は謎のままでした。従来のモデルは下層ヘイズを境界条件として与え、固体の硫黄同素体（S<sub>8</sub>）であると仮定していました。
+                私のモデルは、固体硫黄が雲底下では安定に存在できないことからこの仮定を棄却しました。
+                さらに、観測された粒径分布をもつ下層ヘイズは、宇宙塵の継続的な流入を考慮した場合にのみ形成され、
+                火山灰のような下方からの供給源では再現できないことを見出しました
+                （<a href="https://doi.org/10.1038/s41550-026-02843-4" target="_blank">Karyu et al., 2026, <em>Nature Astronomy</em></a>）。
+                また、宇宙塵に含まれる鉄は、長年正体不明である金星の紫外吸収物質の有力な供給源となりえ、EnVision ミッションによって検証可能です。
+            </p>
+            <h3>雲粒はどこから来るのか</h3>
+            <p>
+                凝結核となりうるすべての供給源をモデルに含め、核生成率を与えるのではなく核生成理論から計算することで、
+                金星の雲の起源の内訳を初めて定量的に示しました（Karyu et al., 2026, <em>The Planetary Science Journal</em>, 受理済）。
+                計算された雲粒の約90%は、雲の主成分であるH<sub>2</sub>SO<sub>4</sub>ではなくS<sub>8</sub>に由来します。
+                飽和蒸気圧の低いS<sub>8</sub>が均質核生成し、その硫黄の核の上にH<sub>2</sub>SO<sub>4</sub>溶液が凝結します。
+                残りの約10%は下層ヘイズに由来します。S<sub>8</sub>がない場合、雲の光学的厚さは約40%減少し、雲構造は観測から大きく外れます。
+                このメカニズムは、降下プローブが硫黄同素体の存在量を測定する DAVINCI ミッションによって検証できます。
+            </p>
+            <figure>
+                <img src="images/venus_cloud_formation.png" alt="SPECKで計算された金星の雲形成過程の模式図">
+                <figcaption>
+                    SPECKで計算された金星の雲形成過程。宇宙塵はアブレーションにより流星煙粒子（MSP）となって下層ヘイズを形成し、
+                    雲粒の約90%はS<sub>8</sub>の核生成、約10%は下層ヘイズに由来する。
+                </figcaption>
+            </figure>
         </div>
     </main>
+
+    <footer>
+        <p>&copy; 2026 狩生宏喜. Powered by GitHub Pages.</p>
+    </footer>
 </body>
 </html>

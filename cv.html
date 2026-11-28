@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>CV - あなたの名前</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CV - Hiroki Karyu</title>
     <link rel="stylesheet" href="style.css">
     <style>
         header p {
@@ -29,23 +30,91 @@
             <a href="cv.html">CV</a>
             <a href="publications.html">Publications</a>
             <a href="presentations.html">Presentations</a>
+            <a href="teachingservice.html">Teaching/Service</a>
             <a href="cv_ja.html">日本語</a>
         </nav>
     </header>
 
     <main>
-        <p><a href="assets/cv.pdf" target="_blank">📄 Download Full CV</a></p>
-
-        <h2>Education & Employment</h2>
+        <h2>Research Experience</h2>
+        <dl class="cv-list">
+            <dt>2026 &ndash; present</dt>
+            <dd><strong>JSPS PD Postdoctoral Research Fellow</strong> (Supervisor: Dr. Takanori Kodama)<br>Earth-Life Science Institute, Institute of Science Tokyo, Japan</dd>
+            <dt>2024 &ndash; present</dt>
+            <dd><strong>Visiting Researcher</strong> (Supervisor: Dr. Séverine Robert)<br>Royal Belgian Institute for Space Aeronomy (BIRA-IASB), Belgium</dd>
+            <dt>2023 &ndash; 2026</dt>
+            <dd><strong>JSPS DC1 Doctoral Research Fellow</strong> (Supervisor: Dr. Naoki Terada)<br>Department of Geophysics, Tohoku University, Japan</dd>
+        </dl>
+        <h2 class="section-gap">Education</h2>
+        <dl class="cv-list">
+            <dt>2026</dt>
+            <dd><strong>Ph.D.</strong>, double degree, Tohoku University (Japan) and Université Catholique de Louvain (Belgium)<br>Thesis: &ldquo;Origins and life cycle of Venus&rsquo; clouds investigated with a high-accuracy cloud microphysics model&rdquo;<br>Supervisors: Dr. Naoki Terada (Tohoku University), Dr. Michel Crucifix (UCLouvain), Dr. Ann Carine Vandaele (BIRA-IASB)</dd>
+            <dt>2023</dt>
+            <dd><strong>M.S.</strong>, Tohoku University, Japan<br>Thesis: &ldquo;GCM study of Venusian cloud morphology in low latitudes and its formation mechanism&rdquo;<br>Supervisor: Prof. Naoki Terada (Tohoku University)</dd>
+            <dt>2021</dt>
+            <dd><strong>B.S.</strong>, Tohoku University, Japan</dd>
+        </dl>
+        <h2 class="section-gap">Science Teams and Collaborations</h2>
+        <dl class="cv-list">
+            <dt>2026 &ndash; present</dt>
+            <dd>EnVision VenSpec Suite Atmospheric Modeling Working Group, Coordinator</dd>
+            <dt>2025 &ndash; present</dt>
+            <dd>EnVision VenSpec Suite Science Team, Member</dd>
+            <dt>2022 &ndash; 2025</dt>
+            <dd>Venus Upper-Atmosphere GCM Intercomparison, Tohoku University team representative</dd>
+        </dl>
+        <h2 class="section-gap">Modeling and Computational Experience</h2>
+        <h3>Model development</h3>
         <ul>
-            <li>2024/4 - Present: University of XXX Graduate Student</li>
-            <li>2021/4 - 2024/3: University of XXX Graduate School, Doctoral Program (Ph.D. in Science)</li>
+            <li><strong>SPECK</strong> (Simulator of Particle Evolution, Composition, and Kinetics; Karyu et al. 2025): a 1D cloud microphysics model with a moving-center bin scheme and simultaneous multicomponent condensation. <a href="https://doi.org/10.5281/zenodo.14600375" target="_blank">[Source code]</a></li>
+            <li><strong>Cloud scheme for a Venus GCM</strong> (Karyu et al. 2023): the H<sub>2</sub>SO<sub>4</sub> cycle through condensation, evaporation, sedimentation and simple chemistry</li>
+            <li><strong>One-dimensional Venus cloud microphysics model</strong> (Karyu et al. 2024): a Venus cloud microphysics model replicated from Imamura &amp; Hashimoto (2001)</li>
+            <li><strong>PROTEUS</strong> (Photochemical and radiation transport model for extensive use; Nakamura et al. 2023): a 1D photochemical model designed for adaptability to many planetary atmospheres, efficient handling of thousands of chemical reactions, and intuitive operation with a GUI. <a href="https://github.com/PAT-TohokuUniv/PROTEUS" target="_blank">[Source code]</a></li>
         </ul>
-
-        <h2>Grants & Funding</h2>
+        <h3>General circulation models</h3>
         <ul>
-            <li>JSPS PD</li>
+            <li>CCSR/NIES AGCM, MIROC4</li>
+            <li>Venus thermosphere GCM (Tohoku VTGCM)</li>
         </ul>
+        <h3>Computing</h3>
+        <ul>
+            <li>Fortran, Python, Julia</li>
+            <li>Data analysis and visualization: GrADS, GTOOL</li>
+        </ul>
+        <h2 class="section-gap">Grants &amp; Funding</h2>
+        <h3>Fellowships</h3>
+        <dl class="cv-list">
+            <dt>2026 &ndash; 2029</dt>
+            <dd>JSPS Research Fellowship for Young Scientists (PD)</dd>
+            <dt>2023 &ndash; 2026</dt>
+            <dd>JSPS Research Fellowship for Young Scientists (DC1)</dd>
+            <dt>2022 &ndash; 2026</dt>
+            <dd>The International Joint Graduate Program in Earth and Environmental Science (GP-EES), Tohoku University</dd>
+        </dl>
+        <h3>Grants as Co-Investigator</h3>
+        <dl class="cv-list">
+            <dt>2025 &ndash; 2028</dt>
+            <dd>Grant-in-Aid for Scientific Research, &ldquo;Exploration of Venus&rsquo; Climate Formation, Evolution, and Habitability via Coupled Modelings of General Circulation, Clouds, Chemistry, and Escape&rdquo; (PI: Takeshi Kuroda)</dd>
+            <dt>2024 &ndash; 2026</dt>
+            <dd>Grant-in-Aid for Challenging Research, &ldquo;Development of In-Situ Measurement Methods for Venusian Aerosols, Their Integration into Atmospheric Models, and Validation via Satellite Observations&rdquo; (PI: Hiromu Nakagawa)</dd>
+        </dl>
+        <h2 class="section-gap">Awards &amp; Honors</h2>
+        <dl class="cv-list">
+            <dt>2026</dt>
+            <dd><strong>President Award</strong>, Tohoku University</dd>
+            <dt>2026</dt>
+            <dd><strong>Aoba Foundation for the Promotion of Science Award</strong>, Tohoku University</dd>
+            <dt>2025</dt>
+            <dd>Outstanding Student Presentation Award, Japan Geoscience Union Meeting 2025</dd>
+            <dt>2021</dt>
+            <dd>Student Presentation Award, SGEPSS (Society of Geomagnetism and Earth, Planetary and Space Sciences) Meeting 2021</dd>
+        </dl>
+        <h2 class="section-gap">Languages</h2>
+        <p>Japanese (native), English (C1), Spanish (B1)</p>
     </main>
+
+    <footer>
+        <p>&copy; 2026 Hiroki Karyu. Powered by GitHub Pages.</p>
+    </footer>
 </body>
 </html>

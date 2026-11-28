@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Research - 狩生宏喜</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Research - Hiroki Karyu</title>
     <link rel="stylesheet" href="style.css">
     <style>
         header p {
@@ -29,20 +30,90 @@
             <a href="cv.html">CV</a>
             <a href="publications.html">Publications</a>
             <a href="presentations.html">Presentations</a>
+            <a href="teachingservice.html">Teaching/Service</a>
             <a href="research_ja.html">日本語</a>
         </nav>
     </header>
 
     <main>
         <div class="research-item">
-            <h2>1. Research Interests</h2>
-            <p>AAA</p>
+            <h2>Overview</h2>
+            <p>
+                Venus&rsquo; climate is determined by its clouds. The sulfuric acid (H<sub>2</sub>SO<sub>4</sub>) clouds reflect more than
+                70% of the incoming sunlight; without them, the surface would be roughly 200 K hotter still. Observations show that
+                the column abundance of the clouds varies by a factor of ten, and their albedo and particle size by a factor of two,
+                in both space and time. The clouds drive convection and the global circulation through radiative transfer, and these
+                dynamical processes in turn shape the clouds.
+            </p>
+            <p>
+                Understanding this coupling requires both planetary-scale dynamics and the physics of individual particles.
+                I started with a general circulation model (GCM), then ventured into microphysics to understand how the clouds form.
+            </p>
         </div>
 
         <div class="research-item">
-            <h2>2. Research Projects</h2>
-            <p>AAA</p>
+            <h2>1. How the circulation shapes clouds: starting from a GCM</h2>
+            <p>
+                Near-infrared observations show planetary-scale cloud markings propagating quasi-periodically at low latitudes of Venus,
+                but their formation mechanism was unknown. I analyzed a Venus GCM that represents the
+                H<sub>2</sub>SO<sub>4</sub> cycle through condensation, evaporation, sedimentation and simple chemistry
+                (<a href="https://doi.org/10.1029/2022JE007595" target="_blank">Karyu et al., 2023, <em>JGR Planets</em></a>).
+            </p>
+            <p>
+                On a slowly rotating planet such as Venus, the weak Coriolis force allows waves and circulations to grow to planetary scales,
+                and material is transported from the equator to the poles by the large-scale residual circulation.
+                The simulated cloud opacity varied quasi-periodically, in agreement with observations and in correlation with an equatorial
+                Kelvin wave. By analyzing the wave amplitudes against the dispersion relation, we showed quantitatively that the vertical wind
+                of the Kelvin wave is essential for maintaining this cloud marking &mdash; in other words, how clouds visualize the vertical motion
+                of the waves that pass through them.
+            </p>
+        </div>
+
+        <div class="research-item">
+            <h2>2. How do Venus&rsquo; clouds form? Microphysics from the nanometer up</h2>
+            <p>
+                A cloud droplet on Venus starts as a cluster of molecules about 1 nm in size and grows into a micrometer-sized droplet.
+                To follow this growth, I developed <strong>SPECK</strong> (Simulator of Particle Evolution, Composition, and Kinetics;
+                <a href="https://doi.org/10.1029/2025EA004203" target="_blank">Karyu et al., 2025, <em>Earth and Space Science</em></a>),
+                the first planetary cloud microphysics model to use a moving-center bin scheme, which minimizes numerical diffusion during condensation.
+                SPECK allows any number of species to condense simultaneously, reproduces the cloud structure measured by the Pioneer Venus probe,
+                and keeps its accuracy at half the typical resolution while running six times faster. It was designed from the start with
+                three-dimensional modeling and application to other planets in mind
+                (<a href="https://doi.org/10.5281/zenodo.14600375" target="_blank">source code</a>).
+            </p>
+            <h3>A cosmic origin of the lower haze</h3>
+            <p>
+                For nearly five decades, entry probes have detected a layer of involatile particles below the cloud base, where H<sub>2</sub>SO<sub>4</sub>
+                is not stable in liquid form, yet its composition remained a mystery. Previous models imposed this lower haze as a boundary condition and
+                assumed it consists of solid sulfur allotropes (S<sub>8</sub>). My model ruled out this assumption, because solid sulfur cannot be stable
+                below the cloud base. I found that a lower haze with the observed size distribution forms only when the continuous influx of cosmic dust
+                is included, whereas a source from below, such as volcanic ash, cannot produce it
+                (<a href="https://doi.org/10.1038/s41550-026-02843-4" target="_blank">Karyu et al., 2026, <em>Nature Astronomy</em></a>).
+                The iron content of the cosmic dust also offers a plausible source for Venus&rsquo; long-unidentified ultraviolet absorber,
+                which can be tested by the EnVision mission.
+            </p>
+            <h3>Where do the cloud particles come from?</h3>
+            <p>
+                With all sources of condensation nuclei included, and with nucleation rates computed from nucleation theory rather than prescribed,
+                I obtained the first quantitative breakdown of where Venus&rsquo; clouds originate (Karyu et al., 2026, <em>The Planetary Science Journal</em>, accepted).
+                About 90% of the simulated cloud particles trace back not to H<sub>2</sub>SO<sub>4</sub>, the main cloud material, but to S<sub>8</sub>:
+                S<sub>8</sub> nucleates homogeneously because of its lower saturation vapor pressure, and H<sub>2</sub>SO<sub>4</sub> solution then condenses
+                onto these sulfur cores. The lower haze accounts for the remaining ~10%. Without S<sub>8</sub>, the cloud opacity drops by ~40% and the cloud
+                structure deviates significantly from observations. This mechanism can be verified by the DAVINCI mission, whose descending probe will
+                measure sulfur allotrope abundances.
+            </p>
+            <figure>
+                <img src="images/venus_cloud_formation.png" alt="Schematic of cloud formation on Venus as simulated with SPECK">
+                <figcaption>
+                    Cloud formation on Venus as simulated with SPECK. Cosmic dust ablates into meteoric smoke particles (MSPs) that build the lower haze,
+                    whereas ~90% of the cloud particles originate from S<sub>8</sub> nucleation and ~10% from the lower haze.
+                </figcaption>
+            </figure>
         </div>
     </main>
+
+    <footer>
+        <p>&copy; 2026 Hiroki Karyu. Powered by GitHub Pages.</p>
+    </footer>
 </body>
 </html>

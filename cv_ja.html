@@ -2,7 +2,8 @@
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
-    <title>履歴書 - 狩生宏喜</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>経歴 - 狩生宏喜</title>
     <link rel="stylesheet" href="style.css">
     <style>
         header p {
@@ -27,25 +28,93 @@
             <a href="index_ja.html">ホーム</a>
             <a href="research_ja.html">研究</a>
             <a href="cv_ja.html">経歴</a>
-            <a href="publications.html">出版物</a>
-            <a href="presentations.html">発表</a>
+            <a href="publications_ja.html">出版物</a>
+            <a href="presentations_ja.html">発表</a>
+            <a href="teachingservice_ja.html">教育・コミュニティ活動</a>
             <a href="cv.html">English</a>
         </nav>
     </header>
 
     <main>
-        <p><a href="assets/cv.pdf" target="_blank">📄 PDF版のCVをダウンロード</a></p>
-
-        <h2>学歴・職歴</h2>
+        <h2>職歴・研究歴</h2>
+        <dl class="cv-list">
+            <dt>2026年 &ndash; 現在</dt>
+            <dd><strong>日本学術振興会 特別研究員（PD）</strong>（受入研究者: 小玉貴則 准教授）<br>東京科学大学 地球生命研究所（ELSI）</dd>
+            <dt>2024年 &ndash; 現在</dt>
+            <dd><strong>客員研究員</strong>（受入研究者: Dr. Séverine Robert）<br>ベルギー王立宇宙航空研究所（BIRA-IASB）</dd>
+            <dt>2023年 &ndash; 2026年</dt>
+            <dd><strong>日本学術振興会 特別研究員（DC1）</strong>（指導教員: 寺田直樹 教授）<br>東北大学 大学院理学研究科 地球物理学専攻</dd>
+        </dl>
+        <h2 class="section-gap">学歴</h2>
+        <dl class="cv-list">
+            <dt>2026年</dt>
+            <dd><strong>博士</strong>（ダブルディグリー）, 東北大学・ルーヴァン・カトリック大学（ベルギー）<br>博士論文: &ldquo;Origins and life cycle of Venus&rsquo; clouds investigated with a high-accuracy cloud microphysics model&rdquo;<br>指導教員: 寺田直樹（東北大学）, Michel Crucifix（UCLouvain）, Ann Carine Vandaele（BIRA-IASB）</dd>
+            <dt>2023年</dt>
+            <dd><strong>修士</strong>, 東北大学<br>修士論文: &ldquo;GCM study of Venusian cloud morphology in low latitudes and its formation mechanism&rdquo;<br>指導教員: 寺田直樹（東北大学）</dd>
+            <dt>2021年</dt>
+            <dd><strong>学士</strong>, 東北大学</dd>
+        </dl>
+        <h2 class="section-gap">サイエンスチーム・共同研究</h2>
+        <dl class="cv-list">
+            <dt>2026年 &ndash; 現在</dt>
+            <dd>EnVision VenSpec Suite Atmospheric Modeling Working Group, コーディネーター</dd>
+            <dt>2025年 &ndash; 現在</dt>
+            <dd>EnVision VenSpec Suite Science Team, メンバー</dd>
+            <dt>2022年 &ndash; 2025年</dt>
+            <dd>金星上層大気GCM相互比較プロジェクト, 東北大学チーム代表</dd>
+        </dl>
+        <h2 class="section-gap">モデル開発・計算機スキル</h2>
+        <h3>モデル開発</h3>
         <ul>
-            <li>2024年4月 - 現在: 〇〇大学 博士研究員</li>
-            <li>2021年4月 - 2024年3月: 〇〇大学大学院 博士後期課程修了（博士（理学））</li>
+            <li><strong>SPECK</strong>（Simulator of Particle Evolution, Composition, and Kinetics; Karyu et al. 2025）: moving-center ビン法と多成分同時凝結を備えた1次元雲微物理モデル <a href="https://doi.org/10.5281/zenodo.14600375" target="_blank">[ソースコード]</a></li>
+            <li><strong>金星GCM用の雲スキーム</strong>（Karyu et al. 2023）: 凝結・蒸発・重力沈降と簡易化学によるH<sub>2</sub>SO<sub>4</sub>循環</li>
+            <li><strong>1次元金星雲微物理モデル</strong>（Karyu et al. 2024）: Imamura &amp; Hashimoto (2001) を再現した金星雲微物理モデル</li>
+            <li><strong>PROTEUS</strong>（Photochemical and radiation transport model for extensive use; Nakamura et al. 2023）: 多様な惑星大気への適用、数千以上の化学反応の効率的な取り扱い、GUIによる直感的な操作を目指した1次元光化学モデル <a href="https://github.com/PAT-TohokuUniv/PROTEUS" target="_blank">[ソースコード]</a></li>
         </ul>
-
-        <h2>獲得競争的資金</h2>
+        <h3>大気大循環モデル</h3>
         <ul>
-            <li>2024年度 - 2026年度: 日本学術振興会 特別研究員（PD）研究奨励費</li>
+            <li>CCSR/NIES AGCM, MIROC4</li>
+            <li>金星熱圏GCM（Tohoku VTGCM）</li>
         </ul>
+        <h3>計算機</h3>
+        <ul>
+            <li>Fortran, Python, Julia</li>
+            <li>データ解析・可視化: GrADS, GTOOL</li>
+        </ul>
+        <h2 class="section-gap">獲得競争的資金</h2>
+        <h3>フェローシップ</h3>
+        <dl class="cv-list">
+            <dt>2026年 &ndash; 2029年</dt>
+            <dd>日本学術振興会 特別研究員（PD）</dd>
+            <dt>2023年 &ndash; 2026年</dt>
+            <dd>日本学術振興会 特別研究員（DC1）</dd>
+            <dt>2022年 &ndash; 2026年</dt>
+            <dd>東北大学 環境・地球科学国際共同大学院プログラム（GP-EES）</dd>
+        </dl>
+        <h3>研究分担者</h3>
+        <dl class="cv-list">
+            <dt>2025年 &ndash; 2028年</dt>
+            <dd>科学研究費助成事業 基盤研究, &ldquo;Exploration of Venus&rsquo; Climate Formation, Evolution, and Habitability via Coupled Modelings of General Circulation, Clouds, Chemistry, and Escape&rdquo;（研究代表者: 黒田剛史）</dd>
+            <dt>2024年 &ndash; 2026年</dt>
+            <dd>科学研究費助成事業 挑戦的研究, &ldquo;Development of In-Situ Measurement Methods for Venusian Aerosols, Their Integration into Atmospheric Models, and Validation via Satellite Observations&rdquo;（研究代表者: 中川広務）</dd>
+        </dl>
+        <h2 class="section-gap">受賞</h2>
+        <dl class="cv-list">
+            <dt>2026年</dt>
+            <dd><strong>東北大学総長賞</strong></dd>
+            <dt>2026年</dt>
+            <dd><strong>青葉理学振興会賞</strong>（東北大学）</dd>
+            <dt>2025年</dt>
+            <dd>日本地球惑星科学連合2025年大会 学生優秀発表賞</dd>
+            <dt>2021年</dt>
+            <dd>地球電磁気・地球惑星圏学会（SGEPSS）2021年講演会 学生発表賞</dd>
+        </dl>
+        <h2 class="section-gap">語学</h2>
+        <p>日本語（母語）, 英語（C1）, スペイン語（B1）</p>
     </main>
+
+    <footer>
+        <p>&copy; 2026 狩生宏喜. Powered by GitHub Pages.</p>
+    </footer>
 </body>
 </html>
