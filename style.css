@@ -144,3 +144,10 @@ figcaption {
 .research-item:last-child {
     border-bottom: none;
 }
+/* One-sentence takeaway at the top of a research topic */
+.key-point {
+    border-left: 4px solid #1a2a6c;
+    background-color: #f1f3fa;
+    padding: 10px 14px;
+    margin: 0.8em 0;
+}

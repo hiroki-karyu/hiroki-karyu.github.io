@@ -39,74 +39,97 @@
         <div class="research-item">
             <h2>Overview</h2>
             <p>
-                Venus&rsquo; climate is determined by its clouds. The sulfuric acid (H<sub>2</sub>SO<sub>4</sub>) clouds reflect more than
-                70% of the incoming sunlight; without them, the surface would be roughly 200 K hotter still. Observations show that
-                the column abundance of the clouds varies by a factor of ten, and their albedo and particle size by a factor of two,
-                in both space and time. The clouds drive convection and the global circulation through radiative transfer, and these
-                dynamical processes in turn shape the clouds.
+                Venus is completely covered by thick clouds made of sulfuric acid. These clouds reflect more than 70% of the incoming
+                sunlight back to space; without them, the surface would be roughly 200 degrees hotter still.
+                In other words, the climate of Venus is determined by its clouds.
             </p>
             <p>
-                Understanding this coupling requires both planetary-scale dynamics and the physics of individual particles.
-                I started with a general circulation model (GCM), then ventured into microphysics to understand how the clouds form.
-            </p>
-        </div>
-
-        <div class="research-item">
-            <h2>1. How the circulation shapes clouds: starting from a GCM</h2>
-            <p>
-                Near-infrared observations show planetary-scale cloud markings propagating quasi-periodically at low latitudes of Venus,
-                but their formation mechanism was unknown. I analyzed a Venus GCM that represents the
-                H<sub>2</sub>SO<sub>4</sub> cycle through condensation, evaporation, sedimentation and simple chemistry
-                (<a href="https://doi.org/10.1029/2022JE007595" target="_blank">Karyu et al., 2023, <em>JGR Planets</em></a>).
+                Observations show that the amount of cloud varies by a factor of ten from place to place and over time, and that the fraction
+                of sunlight the clouds reflect and the size of the cloud particles vary by a factor of two.
+                By absorbing and reflecting light and heat, the clouds drive the motion of the atmosphere, and that motion in turn reshapes the clouds.
             </p>
             <p>
-                On a slowly rotating planet such as Venus, the weak Coriolis force allows waves and circulations to grow to planetary scales,
-                and material is transported from the equator to the poles by the large-scale residual circulation.
-                The simulated cloud opacity varied quasi-periodically, in agreement with observations and in correlation with an equatorial
-                Kelvin wave. By analyzing the wave amplitudes against the dispersion relation, we showed quantitatively that the vertical wind
-                of the Kelvin wave is essential for maintaining this cloud marking &mdash; in other words, how clouds visualize the vertical motion
-                of the waves that pass through them.
+                Understanding this requires both the planet-wide flow of the atmosphere and the physics of individual cloud particles.
+                I started with simulations of the whole atmosphere (general circulation models, GCMs), and then moved on to
+                how cloud particles are born and grow (cloud microphysics).
             </p>
         </div>
 
         <div class="research-item">
-            <h2>2. How do Venus&rsquo; clouds form? Microphysics from the nanometer up</h2>
-            <p>
-                A cloud droplet on Venus starts as a cluster of molecules about 1 nm in size and grows into a micrometer-sized droplet.
-                To follow this growth, I developed <strong>SPECK</strong> (Simulator of Particle Evolution, Composition, and Kinetics;
-                <a href="https://doi.org/10.1029/2025EA004203" target="_blank">Karyu et al., 2025, <em>Earth and Space Science</em></a>),
-                the first planetary cloud microphysics model to use a moving-center bin scheme, which minimizes numerical diffusion during condensation.
-                SPECK allows any number of species to condense simultaneously, reproduces the cloud structure measured by the Pioneer Venus probe,
-                and keeps its accuracy at half the typical resolution while running six times faster. It was designed from the start with
-                three-dimensional modeling and application to other planets in mind
-                (<a href="https://doi.org/10.5281/zenodo.14600375" target="_blank">source code</a>).
+            <h2>1. Why do Venus&rsquo; clouds show planet-sized patterns?</h2>
+            <p class="key-point">
+                I showed that the planet-sized patterns seen in Venus&rsquo; clouds are maintained by a large atmospheric wave
+                that moves the clouds up and down (<a href="https://doi.org/10.1029/2022JE007595" target="_blank">Karyu et al., 2023, <em>JGR Planets</em></a>).
             </p>
-            <h3>A cosmic origin of the lower haze</h3>
             <p>
-                For nearly five decades, entry probes have detected a layer of involatile particles below the cloud base, where H<sub>2</sub>SO<sub>4</sub>
-                is not stable in liquid form, yet its composition remained a mystery. Previous models imposed this lower haze as a boundary condition and
-                assumed it consists of solid sulfur allotropes (S<sub>8</sub>). My model ruled out this assumption, because solid sulfur cannot be stable
-                below the cloud base. I found that a lower haze with the observed size distribution forms only when the continuous influx of cosmic dust
-                is included, whereas a source from below, such as volcanic ash, cannot produce it
-                (<a href="https://doi.org/10.1038/s41550-026-02843-4" target="_blank">Karyu et al., 2026, <em>Nature Astronomy</em></a>).
-                The iron content of the cosmic dust also offers a plausible source for Venus&rsquo; long-unidentified ultraviolet absorber,
-                which can be tested by the EnVision mission.
+                Infrared observations of Venus show planet-sized cloud patterns near the equator that appear again and again at
+                nearly regular intervals as they travel around the planet. Why they form was not known.
+                To find out, I analyzed a Venus GCM that includes the cycle of sulfuric acid &mdash; vapor turning into cloud droplets,
+                evaporating, and falling &mdash; together with simple chemistry.
             </p>
-            <h3>Where do the cloud particles come from?</h3>
             <p>
-                With all sources of condensation nuclei included, and with nucleation rates computed from nucleation theory rather than prescribed,
-                I obtained the first quantitative breakdown of where Venus&rsquo; clouds originate (Karyu et al., 2026, <em>The Planetary Science Journal</em>, accepted).
-                About 90% of the simulated cloud particles trace back not to H<sub>2</sub>SO<sub>4</sub>, the main cloud material, but to S<sub>8</sub>:
-                S<sub>8</sub> nucleates homogeneously because of its lower saturation vapor pressure, and H<sub>2</sub>SO<sub>4</sub> solution then condenses
-                onto these sulfur cores. The lower haze accounts for the remaining ~10%. Without S<sub>8</sub>, the cloud opacity drops by ~40% and the cloud
-                structure deviates significantly from observations. This mechanism can be verified by the DAVINCI mission, whose descending probe will
-                measure sulfur allotrope abundances.
+                Because Venus rotates very slowly, waves and flows in its atmosphere can grow until they span the whole planet.
+                Cloud material is carried from the equator toward the poles by a slow, large-scale flow.
+                In the simulation, the cloud thickness varied at nearly regular intervals, as observed, and this variation moved together with
+                a planet-sized wave travelling along the equator (an equatorial Kelvin wave).
+                By examining the properties of this wave in detail, we showed quantitatively that its up-and-down winds are essential for
+                maintaining the cloud pattern. In other words, the cloud patterns make the otherwise invisible vertical motion of atmospheric waves visible.
+            </p>
+        </div>
+
+        <div class="research-item">
+            <h2>2. Where do Venus&rsquo; clouds come from?</h2>
+            <p>
+                A cloud droplet on Venus starts as a cluster of a few molecules about 1 nanometer (a millionth of a millimeter) across,
+                and grows into a droplet about a thousand times larger. To follow this growth from the very beginning, I developed the cloud
+                microphysics model <strong>SPECK</strong> (<a href="https://doi.org/10.1029/2025EA004203" target="_blank">Karyu et al., 2025, <em>Earth and Space Science</em></a>).
+            </p>
+            <p>
+                SPECK calculates particle growth more accurately and faster than previous models. It can handle several substances turning into cloud particles at the same time,
+                and it reproduces the cloud structure actually measured by the Pioneer Venus probe.
+                It was designed from the start with three-dimensional modeling and other planets in mind,
+                and its <a href="https://doi.org/10.5281/zenodo.14600375" target="_blank">source code</a> is public.
+            </p>
+            <h3>The haze below the clouds comes from space</h3>
+            <p class="key-point">
+                I showed that the haze below Venus&rsquo; clouds (the lower haze), whose nature had been unknown for nearly fifty years,
+                originates from dust falling in from space (<a href="https://doi.org/10.1038/s41550-026-02843-4" target="_blank">Karyu et al., 2026, <em>Nature Astronomy</em></a>).
+            </p>
+            <p>
+                Probes that descended through Venus&rsquo; atmosphere repeatedly detected a layer of particles that do not easily evaporate,
+                below the bottom of the clouds. Sulfuric acid cannot exist as liquid droplets at these altitudes, so what these particles are made of
+                remained a mystery. Previous models assumed they were solid sulfur.
+                My calculations show that solid sulfur cannot survive below the cloud base either, so this assumption does not hold.
+                The observed sizes of the haze particles could be reproduced only when the continuous infall of cosmic dust was included;
+                particles supplied from below, such as volcanic ash, could not reproduce them.
+            </p>
+            <p>
+                Venus&rsquo; clouds have also long been known to contain an unidentified substance that absorbs ultraviolet light.
+                The iron in cosmic dust is a plausible source for it, which the future EnVision mission can test.
+            </p>
+            <h3>Nine in ten cloud particles start from a sulfur seed</h3>
+            <p class="key-point">
+                I found that about 90% of Venus&rsquo; cloud particles are born not from sulfuric acid, the main ingredient of the clouds,
+                but from tiny sulfur particles that act as seeds (Karyu et al., 2026, <em>The Planetary Science Journal</em>, accepted).
+            </p>
+            <p>
+                A cloud droplet needs a small particle to start from &mdash; a seed.
+                By including every candidate seed in the model, and by calculating how fast seeds form from theory instead of assuming it,
+                I obtained the first quantitative breakdown of where Venus&rsquo; clouds come from.
+            </p>
+            <p>
+                Sulfur (S<sub>8</sub>) is less able than sulfuric acid to stay as a gas,
+                so its molecules cluster into tiny particles first. Liquid sulfuric acid then collects around these sulfur particles,
+                which grow into cloud droplets. The remaining ~10% start from lower-haze particles.
+                Without sulfur, the clouds become about 40% thinner and their structure no longer matches observations.
+                This mechanism can be tested by the DAVINCI mission, whose probe will measure the amount of sulfur as it descends through the atmosphere.
             </p>
             <figure>
-                <img src="images/venus_cloud_formation.png" alt="Schematic of cloud formation on Venus as simulated with SPECK">
+                <img src="images/venus_cloud_formation.png" alt="Schematic of how clouds form on Venus, as simulated with SPECK">
                 <figcaption>
-                    Cloud formation on Venus as simulated with SPECK. Cosmic dust ablates into meteoric smoke particles (MSPs) that build the lower haze,
-                    whereas ~90% of the cloud particles originate from S<sub>8</sub> nucleation and ~10% from the lower haze.
+                    How clouds form on Venus, as simulated with SPECK. Cosmic dust evaporates in the atmosphere and re-forms as tiny particles
+                    (MSPs) that build the lower haze. About 90% of the cloud particles start from sulfur (S<sub>8</sub>) seeds,
+                    and about 10% from lower-haze particles.
                 </figcaption>
             </figure>
         </div>
