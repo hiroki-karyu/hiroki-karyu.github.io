@@ -9,5 +9,5 @@
 ├── teachingservice.html  （教育・コミュニティ活動：TA・査読）
 ├── style.css             （デザインを設定するファイル）
 └── images/               （フォルダ：写真や図）
-    ├── profile.jpg
+    ├── profile_subaru.jpg
     └── venus_cloud_formation.png
